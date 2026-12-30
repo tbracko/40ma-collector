@@ -1,0 +1,12 @@
+# Daily 40MA collector
+
+This is an independent read-only data collector intended to remove the ChatGPT scheduled task's dependency on a cloud browser. It uses official Binance spot endpoints and Hyperliquid spot API, no credentials, no order calls. It produces dated JSON reports with underlying closing candles, signal history, exact-decimal calculations and retrieval diagnostics.
+
+## Deployment (not deployed or live-tested)
+1. Create a GitHub repository and upload the contents of this folder, including the hidden `.github/workflows/collect.yml` file. A public repository makes the public-market-data report readable without authentication; no personal balances or secrets are included. Alternatively keep it private and connect an authorized repository reader.
+2. Enable GitHub Actions and allow the workflow to write repository contents. Manually run **Collect 40MA data** once from the Actions tab. Review logs and `reports/latest.json` for seven verified markets. If outbound access is blocked by the runner's region or the exchange, use a runner with permitted exchange access instead; do not bypass geographic restrictions.
+3. Share the raw report URL with ChatGPT, e.g. `https://raw.githubusercontent.com/YOUR-USER/YOUR-REPO/main/reports/latest.json`. The ChatGPT scheduled task can then be configured to read the exact dated report, check that its UTC candle date matches, independently recalculate signals from the closing prices, and render the usual format. A direct link to dated JSON is also available in `reports/YYYY-MM-DD.json`.
+4. Collection is requested at 08:05 and 08:12 WITA. GitHub schedules can be delayed, so 08:15 delivery cannot be guaranteed. The second run preserves successfully validated same-date markets from the first if a later fetch fails. No stale report should be presented as current. The raw URL must be tested for accessibility from the actual scheduled ChatGPT task before relying on it.
+
+## Scope and safety
+BTC, ETH, HYPE, ZEC, SOL, XRP, BNB. Binance USDT spot except HYPE/USDC Hyperliquid spot. No shorts or leverage. No API keys, trades or private holdings. The script records lower-bound streaks and missing historical signals rather than inventing them. Read-only public data retrieval is subject to venue access and availability. The code requests up to 1,000 candles per page; newly listed markets may have less history. GitHub Actions may be subject to usage limits or charges depending on account/repository configuration.
