@@ -1,0 +1,29 @@
+name: Collect 40MA data
+on:
+  schedule:
+    - cron: '5,12 0 * * *'
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: 40ma-daily
+  cancel-in-progress: false
+jobs:
+  collect:
+    runs-on: ubuntu-latest
+    timeout-minutes: 12
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - run: python collect.py
+      - name: Publish dated data
+        run: |
+          git config user.name '40ma-collector'
+          git config user.email '40ma-collector@users.noreply.github.com'
+          git add reports/
+          if ! git diff --cached --quiet; then
+            git commit -m 'Update daily spot candles and 40MA report'
+            git push
+          fi
