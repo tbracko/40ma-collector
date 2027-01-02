@@ -1,41 +1,36 @@
 {
-  "candle_date_utc": "2026-12-31",
-  "confirmation_date_wita": "2027-01-01",
-  "started_utc": "2027-01-01T06:36:02.917011+00:00",
+  "candle_date_utc": "2027-01-01",
+  "confirmation_date_wita": "2027-01-02",
+  "started_utc": "2027-01-02T05:53:47.398177+00:00",
   "markets": {
     "BTC": {
-      "close": "49382.95000000",
-      "sma": "50892.26475000",
-      "distance_pct": "-2.965705608532581564863450100",
+      "close": "47381.01000000",
+      "sma": "50545.01300000",
+      "distance_pct": "-6.259772848411375420953992040",
       "signal": null,
       "regime": "Below",
-      "streak": 71,
+      "streak": 72,
       "streak_lower_bound": false,
       "last_buy": "2026-10-21",
       "last_sell": "2026-10-23",
-      "next_threshold": "50626.14128205128205128205128",
+      "next_threshold": "50269.98948717948717948717949",
       "next_direction": "Above",
-      "proximity_pct": "2.455631123701770957480054480",
-      "action": "Prepare cash",
-      "previous_close": "49999.98000000",
-      "previous_sma": "51163.08525000",
+      "proximity_pct": "5.746926778085506987935846460",
+      "action": "Wait",
+      "previous_close": "49382.95000000",
+      "previous_sma": "50892.26475000",
       "count": 1000,
-      "first_open_utc": "2024-04-06T00:00:00+00:00",
-      "last_close_utc": "2026-12-31T23:59:59.999000+00:00",
+      "first_open_utc": "2024-04-07T00:00:00+00:00",
+      "last_close_utc": "2027-01-01T23:59:59.999000+00:00",
       "status": "verified",
       "market": "BTCUSDT",
       "quote": "USDT",
       "sources": [
         "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BTCUSDT",
-        "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&endTime=1798761599999&limit=1000"
+        "https://data-api.binance.vision/api/v3/klines?symbol=BTCUSDT&interval=1d&endTime=1798847999999&limit=1000"
       ],
-      "retrieved_utc": "2027-01-01T06:36:04.753342+00:00",
+      "retrieved_utc": "2027-01-02T05:53:49.252791+00:00",
       "candles": [
-        [
-          1712361600000,
-          1712447999999,
-          "68896.00000000"
-        ],
         [
           1712448000000,
           1712534399999,
@@ -5030,42 +5025,42 @@
           1798675200000,
           1798761599999,
           "49382.95000000"
+        ],
+        [
+          1798761600000,
+          1798847999999,
+          "47381.01000000"
         ]
       ]
     },
     "ETH": {
-      "close": "1599.62000000",
-      "sma": "1545.06850000",
-      "distance_pct": "3.530684885492131902242521900",
+      "close": "1550.28000000",
+      "sma": "1540.71725000",
+      "distance_pct": "0.620668717767650099328738000",
       "signal": null,
       "regime": "Above",
-      "streak": 2,
+      "streak": 3,
       "streak_lower_bound": false,
       "last_buy": "2026-12-31",
       "last_sell": "2026-12-30",
-      "next_threshold": "1540.472051282051282051282051",
+      "next_threshold": "1536.36000000",
       "next_direction": "Below",
-      "proximity_pct": "3.839598950771167212980503300",
+      "proximity_pct": "0.906037647426384441146606300",
       "action": "Prepare to sell",
-      "previous_close": "1596.18000000",
-      "previous_sma": "1547.21875000",
+      "previous_close": "1599.62000000",
+      "previous_sma": "1545.06850000",
       "count": 1000,
-      "first_open_utc": "2024-04-06T00:00:00+00:00",
-      "last_close_utc": "2026-12-31T23:59:59.999000+00:00",
+      "first_open_utc": "2024-04-07T00:00:00+00:00",
+      "last_close_utc": "2027-01-01T23:59:59.999000+00:00",
       "status": "verified",
       "market": "ETHUSDT",
       "quote": "USDT",
       "sources": [
         "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=ETHUSDT",
-        "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=1d&endTime=1798761599999&limit=1000"
+        "https://data-api.binance.vision/api/v3/klines?symbol=ETHUSDT&interval=1d&endTime=1798847999999&limit=1000"
       ],
-      "retrieved_utc": "2027-01-01T06:36:04.746812+00:00",
+      "retrieved_utc": "2027-01-02T05:53:49.479315+00:00",
       "candles": [
-        [
-          1712361600000,
-          1712447999999,
-          "3351.59000000"
-        ],
         [
           1712448000000,
           1712534399999,
@@ -10060,35 +10055,40 @@
           1798675200000,
           1798761599999,
           "1599.62000000"
+        ],
+        [
+          1798761600000,
+          1798847999999,
+          "1550.28000000"
         ]
       ]
     },
     "HYPE": {
-      "close": "69.952",
-      "sma": "64.3131",
-      "distance_pct": "8.767887102316635335569269700",
+      "close": "70.097",
+      "sma": "64.489125",
+      "distance_pct": "8.695846005043486014114782900",
       "signal": null,
       "regime": "Above",
-      "streak": 14,
+      "streak": 15,
       "streak_lower_bound": false,
       "last_buy": "2026-12-19",
       "last_sell": "2026-11-05",
-      "next_threshold": "64.34533333333333333333333333",
+      "next_threshold": "64.50992307692307692307692308",
       "next_direction": "Below",
-      "proximity_pct": "8.713400609212789324271120400",
+      "proximity_pct": "8.660802333332140910939163800",
       "action": "Hold if already holding",
-      "previous_close": "66.165",
-      "previous_sma": "64.0963",
-      "count": 763,
+      "previous_close": "69.952",
+      "previous_sma": "64.3131",
+      "count": 764,
       "first_open_utc": "2024-11-29T00:00:00+00:00",
-      "last_close_utc": "2026-12-31T23:59:59.999000+00:00",
+      "last_close_utc": "2027-01-01T23:59:59.999000+00:00",
       "status": "verified",
       "market": "@107",
       "quote": "USDC",
       "sources": [
         "https://api.hyperliquid.xyz/info"
       ],
-      "retrieved_utc": "2027-01-01T06:36:03.973999+00:00",
+      "retrieved_utc": "2027-01-02T05:53:48.072933+00:00",
       "candles": [
         [
           1732838400000,
@@ -13904,42 +13904,42 @@
           1798675200000,
           1798761599999,
           "69.952"
+        ],
+        [
+          1798761600000,
+          1798847999999,
+          "70.097"
         ]
       ]
     },
     "ZEC": {
-      "close": "1012.00000000",
-      "sma": "767.75150000",
-      "distance_pct": "31.81348392025284222824703050",
+      "close": "994.80000000",
+      "sma": "772.65575000",
+      "distance_pct": "28.75074054648528791767873340",
       "signal": null,
       "regime": "Above",
-      "streak": 8,
+      "streak": 9,
       "streak_lower_bound": false,
       "last_buy": "2026-12-25",
       "last_sell": "2026-12-24",
-      "next_threshold": "766.9597435897435897435897436",
+      "next_threshold": "772.5461538461538461538461538",
       "next_direction": "Below",
-      "proximity_pct": "31.94955908159522964966903960",
+      "proximity_pct": "28.76900558592466469516384380",
       "action": "Hold if already holding",
-      "previous_close": "974.20000000",
-      "previous_sma": "761.95050000",
+      "previous_close": "1012.00000000",
+      "previous_sma": "767.75150000",
       "count": 1000,
-      "first_open_utc": "2024-04-06T00:00:00+00:00",
-      "last_close_utc": "2026-12-31T23:59:59.999000+00:00",
+      "first_open_utc": "2024-04-07T00:00:00+00:00",
+      "last_close_utc": "2027-01-01T23:59:59.999000+00:00",
       "status": "verified",
       "market": "ZECUSDT",
       "quote": "USDT",
       "sources": [
         "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=ZECUSDT",
-        "https://data-api.binance.vision/api/v3/klines?symbol=ZECUSDT&interval=1d&endTime=1798761599999&limit=1000"
+        "https://data-api.binance.vision/api/v3/klines?symbol=ZECUSDT&interval=1d&endTime=1798847999999&limit=1000"
       ],
-      "retrieved_utc": "2027-01-01T06:36:04.740409+00:00",
+      "retrieved_utc": "2027-01-02T05:53:49.219801+00:00",
       "candles": [
-        [
-          1712361600000,
-          1712447999999,
-          "27.49000000"
-        ],
         [
           1712448000000,
           1712534399999,
@@ -18934,42 +18934,42 @@
           1798675200000,
           1798761599999,
           "1012.00000000"
+        ],
+        [
+          1798761600000,
+          1798847999999,
+          "994.80000000"
         ]
       ]
     },
     "SOL": {
-      "close": "59.81000000",
-      "sma": "62.42000000",
-      "distance_pct": "-4.181352130727330983659083630",
+      "close": "58.63000000",
+      "sma": "62.11750000",
+      "distance_pct": "-5.614359882480782388215881190",
       "signal": null,
       "regime": "Below",
-      "streak": 81,
+      "streak": 82,
       "streak_lower_bound": false,
       "last_buy": "2026-10-12",
       "last_sell": "2026-10-13",
-      "next_threshold": "62.20692307692307692307692308",
+      "next_threshold": "61.86333333333333333333333333",
       "next_direction": "Above",
-      "proximity_pct": "3.853145210154694629586120770",
-      "action": "Prepare cash",
-      "previous_close": "60.40000000",
-      "previous_sma": "62.68250000",
+      "proximity_pct": "5.226574707688991863785764310",
+      "action": "Wait",
+      "previous_close": "59.81000000",
+      "previous_sma": "62.42000000",
       "count": 1000,
-      "first_open_utc": "2024-04-06T00:00:00+00:00",
-      "last_close_utc": "2026-12-31T23:59:59.999000+00:00",
+      "first_open_utc": "2024-04-07T00:00:00+00:00",
+      "last_close_utc": "2027-01-01T23:59:59.999000+00:00",
       "status": "verified",
       "market": "SOLUSDT",
       "quote": "USDT",
       "sources": [
         "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=SOLUSDT",
-        "https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&interval=1d&endTime=1798761599999&limit=1000"
+        "https://data-api.binance.vision/api/v3/klines?symbol=SOLUSDT&interval=1d&endTime=1798847999999&limit=1000"
       ],
-      "retrieved_utc": "2027-01-01T06:36:04.737940+00:00",
+      "retrieved_utc": "2027-01-02T05:53:49.367031+00:00",
       "candles": [
-        [
-          1712361600000,
-          1712447999999,
-          "178.68000000"
-        ],
         [
           1712448000000,
           1712534399999,
@@ -23964,42 +23964,42 @@
           1798675200000,
           1798761599999,
           "59.81000000"
+        ],
+        [
+          1798761600000,
+          1798847999999,
+          "58.63000000"
         ]
       ]
     },
     "XRP": {
-      "close": "0.73980000",
-      "sma": "0.82018750",
-      "distance_pct": "-9.801112550483883258401280200",
+      "close": "0.72980000",
+      "sma": "0.81520750",
+      "distance_pct": "-10.47678045160281278079507365",
       "signal": null,
       "regime": "Below",
-      "streak": 86,
+      "streak": 87,
       "streak_lower_bound": false,
       "last_buy": "2026-08-20",
       "last_sell": "2026-10-08",
-      "next_threshold": "0.8173974358974358974358974359",
+      "next_threshold": "0.8119897435897435897435897436",
       "next_direction": "Above",
-      "proximity_pct": "9.493232115689257650140376740",
+      "proximity_pct": "10.12201745632760297591228890",
       "action": "Wait",
-      "previous_close": "0.75710000",
-      "previous_sma": "0.82499500",
+      "previous_close": "0.73980000",
+      "previous_sma": "0.82018750",
       "count": 1000,
-      "first_open_utc": "2024-04-06T00:00:00+00:00",
-      "last_close_utc": "2026-12-31T23:59:59.999000+00:00",
+      "first_open_utc": "2024-04-07T00:00:00+00:00",
+      "last_close_utc": "2027-01-01T23:59:59.999000+00:00",
       "status": "verified",
       "market": "XRPUSDT",
       "quote": "USDT",
       "sources": [
         "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=XRPUSDT",
-        "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=1d&endTime=1798761599999&limit=1000"
+        "https://data-api.binance.vision/api/v3/klines?symbol=XRPUSDT&interval=1d&endTime=1798847999999&limit=1000"
       ],
-      "retrieved_utc": "2027-01-01T06:36:04.716934+00:00",
+      "retrieved_utc": "2027-01-02T05:53:49.234817+00:00",
       "candles": [
-        [
-          1712361600000,
-          1712447999999,
-          "0.59300000"
-        ],
         [
           1712448000000,
           1712534399999,
@@ -28994,42 +28994,42 @@
           1798675200000,
           1798761599999,
           "0.73980000"
+        ],
+        [
+          1798761600000,
+          1798847999999,
+          "0.72980000"
         ]
       ]
     },
     "BNB": {
-      "close": "463.60000000",
-      "sma": "480.90625000",
-      "distance_pct": "-3.598674377802326336993956720",
+      "close": "449.70000000",
+      "sma": "478.15900000",
+      "distance_pct": "-5.951785912217484142304128960",
       "signal": null,
       "regime": "Below",
-      "streak": 64,
+      "streak": 65,
       "streak_lower_bound": false,
       "last_buy": "2026-10-29",
       "last_sell": "2026-10-30",
-      "next_threshold": "478.8887179487179487179487179",
+      "next_threshold": "476.1464102564102564102564103",
       "next_direction": "Above",
-      "proximity_pct": "3.192540850451847385988715320",
-      "action": "Prepare cash",
-      "previous_close": "463.70000000",
-      "previous_sma": "483.03150000",
+      "proximity_pct": "5.554260136534173123866770140",
+      "action": "Wait",
+      "previous_close": "463.60000000",
+      "previous_sma": "480.90625000",
       "count": 1000,
-      "first_open_utc": "2024-04-06T00:00:00+00:00",
-      "last_close_utc": "2026-12-31T23:59:59.999000+00:00",
+      "first_open_utc": "2024-04-07T00:00:00+00:00",
+      "last_close_utc": "2027-01-01T23:59:59.999000+00:00",
       "status": "verified",
       "market": "BNBUSDT",
       "quote": "USDT",
       "sources": [
         "https://data-api.binance.vision/api/v3/exchangeInfo?symbol=BNBUSDT",
-        "https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&interval=1d&endTime=1798761599999&limit=1000"
+        "https://data-api.binance.vision/api/v3/klines?symbol=BNBUSDT&interval=1d&endTime=1798847999999&limit=1000"
       ],
-      "retrieved_utc": "2027-01-01T06:36:04.739232+00:00",
+      "retrieved_utc": "2027-01-02T05:53:49.204295+00:00",
       "candles": [
-        [
-          1712361600000,
-          1712447999999,
-          "585.40000000"
-        ],
         [
           1712448000000,
           1712534399999,
@@ -34024,11 +34024,16 @@
           1798675200000,
           1798761599999,
           "463.60000000"
+        ],
+        [
+          1798761600000,
+          1798847999999,
+          "449.70000000"
         ]
       ]
     }
   },
   "method": "40-day SMA, strict completed UTC spot close crossovers, long/cash only; 5% proximity band",
-  "finished_utc": "2027-01-01T06:36:04.753965+00:00",
+  "finished_utc": "2027-01-02T05:53:49.480013+00:00",
   "verified_count": 7
 }
